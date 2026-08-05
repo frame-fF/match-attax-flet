@@ -1,0 +1,33 @@
+[
+  {"id": 1, "name": "Wolfgang Richter", "team": "Rhein Sturm", "position": "GK", "attack": 15, "defense": 92, "speed": 55, "price": 4.5, "rarity": "star"},
+  {"id": 2, "name": "Ivan Petrov", "team": "Steppe Wolves", "position": "GK", "attack": 12, "defense": 89, "speed": 52, "price": 3.5, "rarity": "base"},
+  {"id": 3, "name": "Andres Villalba", "team": "Andes FC", "position": "GK", "attack": 10, "defense": 87, "speed": 50, "price": 3.0, "rarity": "base"},
+  {"id": 4, "name": "Sam Whitfield", "team": "Northgate Rovers", "position": "GK", "attack": 14, "defense": 86, "speed": 48, "price": 2.5, "rarity": "base"},
+
+  {"id": 5, "name": "Sven Karlsson", "team": "Nordic Vikings", "position": "DEF", "attack": 35, "defense": 88, "speed": 60, "price": 5.5, "rarity": "base"},
+  {"id": 6, "name": "Marcus Delgado", "team": "Andes FC", "position": "DEF", "attack": 30, "defense": 90, "speed": 58, "price": 6.0, "rarity": "star"},
+  {"id": 7, "name": "Femi Adeyemi", "team": "Lagos United", "position": "DEF", "attack": 32, "defense": 85, "speed": 65, "price": 5.0, "rarity": "base"},
+  {"id": 8, "name": "Luca Moretti", "team": "Milano Rossa", "position": "DEF", "attack": 28, "defense": 82, "speed": 55, "price": 4.0, "rarity": "base"},
+  {"id": 9, "name": "Oliver Banks", "team": "Northgate Rovers", "position": "DEF", "attack": 33, "defense": 80, "speed": 62, "price": 4.0, "rarity": "base"},
+  {"id": 10, "name": "Hakan Yildiz", "team": "Bosphorus SK", "position": "DEF", "attack": 31, "defense": 84, "speed": 57, "price": 4.5, "rarity": "base"},
+  {"id": 11, "name": "Rurik Sorensen", "team": "Nordic Vikings", "position": "DEF", "attack": 27, "defense": 79, "speed": 50, "price": 3.0, "rarity": "base"},
+  {"id": 12, "name": "Tunde Oyelaran", "team": "Lagos United", "position": "DEF", "attack": 29, "defense": 81, "speed": 63, "price": 3.5, "rarity": "base"},
+
+  {"id": 13, "name": "Yusuf Demir", "team": "Bosphorus SK", "position": "MID", "attack": 78, "defense": 55, "speed": 70, "price": 6.5, "rarity": "base"},
+  {"id": 14, "name": "Pablo Cortez", "team": "Real Alcazar", "position": "MID", "attack": 75, "defense": 60, "speed": 68, "price": 6.0, "rarity": "base"},
+  {"id": 15, "name": "Henrik Solberg", "team": "Nordic Vikings", "position": "MID", "attack": 70, "defense": 65, "speed": 60, "price": 5.5, "rarity": "base"},
+  {"id": 16, "name": "Diego Farfan", "team": "Andes FC", "position": "MID", "attack": 80, "defense": 58, "speed": 72, "price": 7.5, "rarity": "star"},
+  {"id": 17, "name": "Tommy Ashworth", "team": "Northgate Rovers", "position": "MID", "attack": 68, "defense": 62, "speed": 58, "price": 4.5, "rarity": "base"},
+  {"id": 18, "name": "Kenji Watanabe", "team": "Tokyo Blaze", "position": "MID", "attack": 72, "defense": 57, "speed": 66, "price": 5.0, "rarity": "base"},
+  {"id": 19, "name": "Mateusz Kowal", "team": "Steppe Wolves", "position": "MID", "attack": 66, "defense": 63, "speed": 55, "price": 4.0, "rarity": "base"},
+  {"id": 20, "name": "Callum Reid", "team": "Northgate Rovers", "position": "MID", "attack": 64, "defense": 59, "speed": 61, "price": 3.5, "rarity": "base"},
+
+  {"id": 21, "name": "Ricardo Solano", "team": "Real Alcazar", "position": "FWD", "attack": 92, "defense": 34, "speed": 80, "price": 8.5, "rarity": "star"},
+  {"id": 22, "name": "Marco Belline", "team": "Milano Rossa", "position": "FWD", "attack": 88, "defense": 40, "speed": 76, "price": 7.5, "rarity": "base"},
+  {"id": 23, "name": "Jonas Dietrich", "team": "Rhein Sturm", "position": "FWD", "attack": 85, "defense": 38, "speed": 74, "price": 7.0, "rarity": "base"},
+  {"id": 24, "name": "Kwame Boateng", "team": "Lagos United", "position": "FWD", "attack": 90, "defense": 30, "speed": 82, "price": 8.0, "rarity": "star"},
+  {"id": 25, "name": "Enzo Ferraro", "team": "Milano Rossa", "position": "FWD", "attack": 79, "defense": 32, "speed": 70, "price": 5.5, "rarity": "base"},
+  {"id": 26, "name": "Bright Osei", "team": "Lagos United", "position": "FWD", "attack": 76, "defense": 28, "speed": 73, "price": 5.0, "rarity": "base"},
+  {"id": 27, "name": "Timo Vogel", "team": "Rhein Sturm", "position": "FWD", "attack": 74, "defense": 33, "speed": 65, "price": 4.5, "rarity": "base"},
+  {"id": 28, "name": "Alvaro Nunez", "team": "Real Alcazar", "position": "FWD", "attack": 72, "defense": 29, "speed": 68, "price": 4.0, "rarity": "base"}
+]
